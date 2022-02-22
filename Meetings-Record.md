@@ -19,3 +19,10 @@
  * Section 2: Juan
  * Section 3: Davinder
  * Section 4: Daniel
+
+2/21/2021 - 55 minutes, all members present
+* Confirmed that the document is still changing, any changes later down the line will be a revision of the document.  We are all still rookies
+* User must be able to posses multiple account
+* Account information; generic info
+* Assumption (USD), only except USD
+* Digits requirement 0.00x, but display two 
