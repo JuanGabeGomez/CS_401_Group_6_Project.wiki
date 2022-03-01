@@ -1,4 +1,4 @@
-2/28/2021 - 10 minutes, all members present
+2/28/2021 - 30 minutes, all members present
 * Client says/wants:
   * Interest calculation is not required
   * Account have a unique account number
