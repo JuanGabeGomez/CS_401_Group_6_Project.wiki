@@ -1,3 +1,37 @@
+3/16/2022 - 15 min, Daniel not present
+Client meeting
+* Client indicated to look at the requirements and use the requirements to come up with class and what the classes do.
+  * Sever client communication
+    * Importance of communication
+    * Message class
+    * How can we have message interface?
+    * Login/Logout message
+    * What do classes possess? and What are their relationships?
+* Per client if we can encapsulate command design pattern, go for it, but don't stress over it.
+
+3/15/2022 - 25 min, all members present
+Design Phase (Top Down)
+
+* External/ATM: Juan
+* Internal/Employees: Daniel
+* Server: Davinder, Skone
+* Client: John
+
+We assume no specific design - whatever the individual is more comfortable with.
+Question to ask: Do we have to have one specific design for all parts or can there be multiple designs?
+
+3/11/2022 - 15 min, all members present
+
+We will be looking at designing top down
+Main categories:
+* Client (1 person) -
+* Server (2 person) -
+* Internal/Employees (1 person) -
+* External/ATM (1 person) -
+
+These main categories/class is to give general idea so that individuals can deep dive and determine which class they will be responsible for.  We will think of what additional classes and values are needed, how we can break up the class and added classes so that it can be reuse by other class, things like money class, check class, cash class, and so on.
+Forgot mention; during next meeting on Tuesday, we should be able to assign individuals to the categories/classes
+
 2/28/2021 - 30 minutes, all members present
 * Client says/wants:
   * Interest calculation is not required
