@@ -1,5 +1,4 @@
-3/16/2022 - 15 min, Daniel not present
-Client meeting
+3/16/2022 - 15 min, Daniel not present, Client meeting
 * Client indicated to look at the requirements and use the requirements to come up with class and what the classes do.
   * Sever client communication
     * Importance of communication
