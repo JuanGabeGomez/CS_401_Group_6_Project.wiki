@@ -1,3 +1,14 @@
+4/4/2022 - Client meeting, 5 min all member present
+* Went over with client the flow where:
+  * Customer goes to the employee or the ATM
+  * The ATM and Employee is communicating with the Server for information
+  * Server load employee text file to confirm employee login
+  * Server load Customer text file to provide employee and ATM with customer's information
+* Server Send/Receive data confirmation
+* Per client
+  * no need to implement security
+  * Req -> Design -> implementation comes from design'
+
 3/16/2022 - Client meeting, 15 min, Daniel not present
 * Client indicated to look at the requirements and use the requirements to come up with class and what the classes do.
   * Sever client communication
