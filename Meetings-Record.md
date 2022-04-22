@@ -1,3 +1,72 @@
+4/21/2022 - Special meeting, 1hr, John present
+* Meeting w/ John: we will stick w/ class:
+* Account.java : account#,balance
+* Customer.java: accounter#,card#,pin#,lname,fname,address
+
+* Change to inquiry:
+  *From desktop:
+    * ("Bank1-desktop","inquiry","","account#,card#,pin#")
+  *return to desktop:
+    * first message:
+      *("Bank1-desktop","inquiry","success",Customer.toString();)
+    * second message:
+      * ("Bank1-desktop","inquiry","success",Account.toString();)
+
+*Saving/Updating customer info:
+  * first message to server:
+    * ("Bank1-desktop","update","",Account.toString();)
+  * second message to server:
+    * ("Bank1-desktop","update","",Customer.toString();)
+
+* From ATM:
+  * ("Bank1-ATM","login","","card#,pin#")
+* return to ATM:
+  * ("Bank1-ATM","login","success",Account.toString();)
+
+* When no further transaction:
+  * from ATM:
+    * ("Bank1-ATM","logout","",Account.toString();)
+  * return from server:
+    * ("Bank1-ATM","logout","success","Have a good day")
+
+4/19/2022 - Group meeting, 30min, all member present
+* Server coder brief clients coder on what to send and what to receive
+* Determine String and int type variables
+* From Desktop:
+  * login: ("Bank1-desktop","login","","username,password")
+  * replied from server if success: ("Bank1-desktop","login","success","username,password")
+  * inquiry: ("Bank1-desktop","inquiry","",Customer.toString())
+  * replied from server if found: ("Bank1-desktop","inquiry","found",Customer.toString())
+  * update: ("Bank1-desktop","update","",Customer.toString())
+  * replied from server after saving: ("Bank1-desktop","update","success","saved")
+  * logout: ("Bank1-desktop","logout","","")
+  * replied from server: ("Bank1-desktop","logout","success","")
+  * authorization: ("Bank1-desktop","authorization","","username,password")
+  * replied from server if success: ("Bank1-desktop","authorization","success","(0/1/2)")
+
+* From ATM:
+  * login: ("Bank1-ATM","login","","card#,pin")
+  * replied from server if success ("Bank1-ATM","login","success",Customer.toString())
+* When customer doesn't need any further transaction
+  * logout: ("Bank1-ATM","logout","",Customer.toString())
+  * replied from server: ("Bank1-ATM","login","success","")
+
+4/13/2022 - Group meeting, 1hr 5min, all members present
+* Think around customer has multiple account type
+  * Pin associated w/ card
+    * card is associated w/ account
+      * multiple card associated to one account
+* Account associated w/ customer
+  * more than one account to a customer
+* Customer.txt -> account#,lName,fName,address
+* Account.txt -> card#,pin#,balance
+  * String balance
+* Card# and pin# gets customer info
+* Customer class: lname,fname,address,account#,card#,pin#,balance
+
+4/5/2022 - Group meeting, 1hr, all members present
+Update design document and finalized presentation slides.
+
 4/4/2022 - Client meeting, 5 min all member present
 * Went over with client the flow where:
   * Customer goes to the employee or the ATM
