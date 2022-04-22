@@ -1,4 +1,4 @@
-4/21/2022 - Special meeting, 1hr, John present
+4/21/2022 - Special meeting, 1hr, John and Skone
 * Meeting w/ John: we will stick w/ class:
 * Account.java : account#,account type,balance
 * Customer.java: saving account#,checking account#,card#,pin#,lname,fname,address
